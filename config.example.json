@@ -1,0 +1,11 @@
+{
+  "client_id": "YOUR_DISCORD_APPLICATION_ID",
+  "vm_name": "PTLAB",
+  "details": "Studying Network & Cybersecurity",
+  "state": "Redes | Fortinet | Palo Alto | SIEM",
+  "large_image": "cybersecurity_lab",
+  "large_text": "PNETLab - Cybersecurity Lab",
+  "small_image": "vmware",
+  "small_text": "VMware Workstation",
+  "check_interval": 5
+}
